@@ -8,7 +8,7 @@ setup(
     version="0.1.1",
     author="jcgokart",
     author_email="",
-    description="Memory System for AI-powered Development",
+    description="AI 开发记忆系统 - 像 Git 一样管理你的项目记忆",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/openlyco/openmem",
