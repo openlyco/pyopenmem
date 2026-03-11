@@ -4,7 +4,7 @@ with open("README.md", "r", encoding="utf-8") as f:
     long_description = f.read()
 
 setup(
-    name="openmem",
+    name="pyopenmem",
     version="0.1.1",
     author="jcgokart",
     author_email="",
